@@ -14,7 +14,7 @@
 namespace Mai\RedirectFixer;
 
 use WP_CLI;
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) exit;
