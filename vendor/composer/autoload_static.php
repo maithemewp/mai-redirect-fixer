@@ -7,18 +7,18 @@ namespace Composer\Autoload;
 class ComposerStaticInit08dcd7f73cab8f21db3c63a556104e97
 {
     public static $files = array (
-        'f6d4f6bcee7247df6b777884c3e22f98' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v5p6.php',
+        'd7b84b18862ca404853ecae4a88762f0' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v6p0.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'M' => 
+        'M' =>
         array (
             'Mai\\RedirectFixer\\' => 18,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Mai\\RedirectFixer\\' => 
+        'Mai\\RedirectFixer\\' =>
         array (
             0 => __DIR__ . '/../..' . '/classes',
         ),
