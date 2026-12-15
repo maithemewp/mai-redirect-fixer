@@ -6,6 +6,7 @@
  * Description:     Attempts to find/fix broken redirects from a CSV file or links in post content.
  * Version:         0.1.2
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
