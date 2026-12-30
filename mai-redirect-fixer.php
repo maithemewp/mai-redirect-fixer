@@ -20,6 +20,16 @@ use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) exit;
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Redirect Fixer'
+	)
+) {
+	return;
+}
+
 // Autoload dependencies.
 require_once __DIR__ . '/vendor/autoload.php';
 
