@@ -1,13 +1,12 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-31 by Claude (Opus 5.6)
 
 ## Now
 
-0.1.1 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass: PHPStan at level 5 with a day-one baseline (15 errors), `config.platform.php` pinned to `Requires PHP` 8.1, a prod-only `vendor/composer/installed.json`, the fleet exclusion list in `.distignore` and `.gitattributes`, and `mai-sites.json` gitignored.
+0.1.3 is released: the PHP version check turns the plugin off with a notice instead of a fatal, and PHPStan is on 2.4.1. Earlier releases brought PUC 6.0 (0.1.1) and the fleet "current and consistent" pass: PHPStan at level 5 with a day-one baseline (15 errors), `config.platform.php` pinned to `Requires PHP` 8.1, a prod-only `vendor/composer/installed.json`, the fleet exclusion list in `.distignore` and `.gitattributes`, and `mai-sites.json` gitignored.
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it.
 - Worth a look in the baseline: a `sprintf()` with more values than placeholders and a `sleep()` given a float, both in `classes/class-cli.php`, and `UrlFetcher::fetch_url()` with a path that returns nothing.
 
 ## Blocked / waiting on

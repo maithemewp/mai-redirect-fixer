@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Redirect Fixer
  * Plugin URI:      https://bizbudding.com/
  * Description:     Attempts to find/fix broken redirects from a CSV file or links in post content.
- * Version:         0.1.2
+ * Version:         0.1.3
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
